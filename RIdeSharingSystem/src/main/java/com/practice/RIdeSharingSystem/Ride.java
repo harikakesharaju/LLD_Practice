@@ -39,6 +39,8 @@ public class Ride {
 
         addObserver(customer);
     }
+    
+    
 
 
     public void addObserver(TripObserver observer) {

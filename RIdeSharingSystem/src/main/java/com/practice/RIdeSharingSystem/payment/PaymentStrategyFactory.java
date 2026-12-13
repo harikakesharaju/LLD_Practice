@@ -9,7 +9,7 @@ public class PaymentStrategyFactory {
 
         switch (method) {
 
-            case CARD:
+            case CARD:	
                 return new CardPaymentStrategy();
 
             case UPI:
